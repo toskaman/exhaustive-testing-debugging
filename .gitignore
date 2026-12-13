@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.verify-tmp/
+.neon/
+.agents/
+.DS_Store
